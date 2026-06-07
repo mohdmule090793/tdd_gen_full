@@ -1,0 +1,55 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  .gitignore — Boomi TDD Generator
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.pytest_cache/
+
+# ── Virtual environments ────────────────────────────────────────────────────
+.venv/
+venv/
+venv_new/
+env/
+ENV/
+
+# ── Secrets / local config ──────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Node / frontend ─────────────────────────────────────────────────────────
+node_modules/
+dist/
+.vite/
+
+# ── Generated outputs (per-run artefacts) ───────────────────────────────────
+output/*
+!output/.gitkeep
+
+# ── User-provided inputs (drop your own; never commit) ──────────────────────
+inputs/xmls/*
+!inputs/xmls/.gitkeep
+inputs/description.txt
+inputs/reference_tdd.docx
+
+# ── IDE ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.claude/settings.local.json
+*.swp
+*.swo
+*~
+
+# ── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ────────────────────────────────────────────────────────────────────
+*.log
